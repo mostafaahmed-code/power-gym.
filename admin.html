@@ -1,0 +1,23 @@
+<div class="pg-page pg-on" data-page="admin">
+  <div class="wrap">
+    <div class="pagehead">
+      <p class="eyebrow">Owner only</p>
+      <h1>Admin <em>area</em></h1>
+      <p>Only the site owner can see this page. Add, edit or delete anyone who created an account, straight from the database.</p>
+    </div>
+    <p class="admin-note" id="adminCount"></p>
+    <p class="admin-hint">A row added here is a list entry only; it does not create a login account. Editing an email updates the list, not that person's login email.</p>
+    <form class="admin-add" id="adminAddForm" autocomplete="off">
+      <input type="text" id="adminAddName" placeholder="Full name" aria-label="Full name" required>
+      <input type="email" id="adminAddEmail" placeholder="Email address" aria-label="Email address" required>
+      <button type="button" class="btn btn-primary admin-add-btn" data-admin-add>Add member</button>
+    </form>
+    <p class="pg-form-msg" id="adminMsg" role="status" aria-live="polite"></p>
+    <div class="tbl-wrap">
+      <table class="pg-admin-table">
+        <thead><tr><th>#</th><th>Name</th><th>Email</th><th>Registered</th><th>Actions</th></tr></thead>
+        <tbody id="adminRows"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
