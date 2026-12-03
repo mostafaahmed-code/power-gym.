@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0b0c">
+<meta name="description" content="Power GYM, Nasr City Cairo. Five training departments, certified coaches and modern equipment under one roof.">
+<title>Power GYM - Contact</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="assets/hero.webp" media="(min-width:701px)">
+<link rel="preload" as="image" href="assets/hero-m.webp" media="(max-width:700px)">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/contact.css">
+
+</head>
+<body>
+<div class="pg-root">
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="Home.html">POWER<span>/</span>GYM</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu">&#9776;</button>
+    <nav id="mainNav">
+      <a href="Home.html" data-nav="home">Home</a>
+      <a href="Departments.html" data-nav="departments">Departments</a>
+      <a href="Schedule.html" data-nav="schedule">Schedule</a>
+      <a href="Trainers.html" data-nav="trainers">Trainers</a>
+      <a href="Membership.html" data-nav="membership">Membership</a>
+      <a href="Contact.html" data-nav="contact" class="pg-active">Contact</a>
+      <a href="Join.html" data-nav="join">Join</a>
+      <a href="Login.html" data-nav="login">Login</a>
+    </nav>
+  </div>
+</header>
+
+<div class="pg-page pg-on" data-page="contact">
+  <div class="wrap">
+    <div class="pagehead">
+      <p class="eyebrow">Say hello</p>
+      <h1>Contact <em>us</em></h1>
+      <p>Questions about a plan or a class? Send us a message or visit the gym.</p>
+    </div>
+
+    <div class="two" style="align-items:start">
+      <form id="contact-contactForm" class="formcard" novalidate>
+        <div class="field">
+          <label for="contact-cname">Full name</label>
+          <input type="text" id="contact-cname" name="name" required>
+        </div>
+        <div class="field">
+          <label for="contact-cemail">Email</label>
+          <input type="email" id="contact-cemail" name="email" required>
+        </div>
+        <div class="field">
+          <label for="contact-subject">Subject</label>
+          <select id="contact-subject" name="subject">
+            <option>Membership question</option>
+            <option>Class booking</option>
+            <option>Personal training</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="5" required></textarea>
+        </div>
+        <p class="pg-form-msg" id="contact-formMsg"></p>
+        <button type="button" data-submit="1" class="btn btn-primary">Send message</button>
+      </form>
+
+      <div class="infobox">
+        <h3>Visit us</h3>
+        <p>25 Sports Street, Nasr City, Cairo</p>
+        <h3>Call</h3>
+        <p>+20 1009537604 C.Mostafa Ahmed Hanoura</p>
+        <p>+20 112627033 C.Ahmed Mahmed Meabed</p>
+        <h3>Email</h3>
+        <p>info@powergym.example</p>
+        <h3>Opening hours</h3>
+        <p>Sat - Thu: 6:00 AM - 12:00 AM</p>
+        <p>Friday: 2:00 PM - 11:00 PM</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="brand">POWER<span>/</span>GYM</div>
+        <p>Build power. Every day. Five departments, certified coaches and modern equipment under one roof.</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <p><a href="Departments.html">Departments</a></p>
+        <p><a href="Schedule.html">Class schedule</a></p>
+        <p><a href="Membership.html">Membership plans</a></p>
+        <p><a href="Join.html">Join now</a></p>
+      </div>
+      <div>
+        <h4>Opening hours</h4>
+        <p>Sat - Thu: 6:00 AM - 12:00 AM</p>
+        <p>Friday: 2:00 PM - 11:00 PM</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>25 Sports Street, Cairo</p>
+        <p>+20 100 123 4567</p>
+        <p>info@powergym.example</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>&copy; 2026 Power GYM. All rights reserved.</span>
+      <span>Built as a web course project.</span>
+    </div>
+    <p class="credits"><b>Photo credits:</b> U.S. Army Corps of Engineers, Skelton Gym Powerlifting Competition (public domain); &ldquo;Fit young man doing deadlift exercise in gym&rdquo; (CC BY 2.0); &ldquo;Deadlift-phase 2&rdquo; (CC BY-SA 2.0); Teddyhtsai (CC0); R. Henrik Nilsson (CC BY 4.0); USMC (public domain); San Francisco Foghorn (CC BY 2.0); Dave Cruz / U.S. Navy, fighter pointers between rounds (public domain); “Girl doing bird dog yoga pose” (CC BY 2.0). Sources via Wikimedia Commons. Images cropped and colour-treated.</p>
+  </div>
+</footer>
+
+</div>
+<script src="script.js"></script>
+<script src="contact.js"></script></body>
+</html>

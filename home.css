@@ -1,0 +1,54 @@
+/* ===== Home page styles ===== */
+/* ===== Hero ===== */
+.hero{position:relative;min-height:82vh;display:flex;align-items:flex-end;overflow:hidden;padding:110px 0 42px;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:72% 42%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(180deg,rgba(11,11,12,.72) 0%,rgba(11,11,12,.35) 32%,rgba(11,11,12,.86) 74%,#0b0b0c 100%),
+  linear-gradient(90deg,rgba(11,11,12,.92) 0%,rgba(11,11,12,.35) 62%,rgba(11,11,12,.15) 100%)}
+.hero h1{font-size:clamp(2.9rem,12.5vw,6.4rem);line-height:.9;letter-spacing:-.005em}
+.hero .kicker{font-size:.72rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.hero .lede{margin-top:20px;max-width:44ch;color:#d6d8db;font-size:1.05rem}
+@media(min-width:820px){
+  .hero{min-height:88vh;padding:150px 0 56px}
+}
+
+/* ===== Department cards ===== */
+.deptgrid{display:grid;gap:14px;margin-top:30px;grid-template-columns:1fr}
+@media(min-width:640px){.deptgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.deptgrid{grid-template-columns:repeat(6,1fr)}}
+.deptcard{position:relative;display:block;overflow:hidden;border-radius:4px;aspect-ratio:4/3;color:#fff;border:1px solid var(--line)}
+.deptcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06) brightness(.72);transition:transform .5s ease,filter .4s ease}
+.deptcard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.05) 0%,rgba(11,11,12,.55) 55%,rgba(11,11,12,.95) 100%)}
+.deptcard:hover img{transform:scale(1.05);filter:grayscale(.15) contrast(1.06) brightness(.85)}
+.deptcard:hover{border-color:rgba(255,90,31,.6)}
+.deptcard .dc-body{position:absolute;left:0;right:0;bottom:0;padding:18px;z-index:2}
+.deptcard h3{font-size:1.35rem}
+.deptcard span{display:block;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-top:6px}
+@media(min-width:980px){.deptcard{grid-column:span 2;aspect-ratio:4/3}.deptcard.big{grid-column:span 3}}
+
+/* ===== Full-bleed band ===== */
+.band{position:relative;overflow:hidden;padding:74px 0;margin-top:12px}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.band::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,11,12,.86),rgba(11,11,12,.55) 45%,rgba(11,11,12,.9))}
+.band h2{font-size:clamp(1.9rem,6.4vw,3.6rem);max-width:20ch}
+.band .lead{color:#d6d8db;margin-top:16px}
+.band-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:34px;border-top:1px solid rgba(255,255,255,.16);padding-top:24px}
+@media(min-width:820px){.band{padding:110px 0}.band-stats{grid-template-columns:repeat(4,1fr)}}
+.band-stats b{display:block;font-family:var(--display);font-size:1.9rem;color:var(--accent);line-height:1}
+.band-stats span{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+
+/* ===== Steps ===== */
+.step-n{font-family:var(--display);font-size:2.6rem;color:transparent;-webkit-text-stroke:1px var(--accent);line-height:1;margin-bottom:10px}
+
+/* ===== Quotes ===== */
+.quote{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;padding:26px}
+.quote p{color:#e6e7e9;font-size:1rem}
+.quote span{display:block;margin-top:16px;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+
+/* ===== CTA ===== */
+.cta{position:relative;overflow:hidden;padding:64px 0;text-align:center}
+.cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.cta::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,11,12,.8),rgba(11,11,12,.66))}
+.cta h2{font-size:clamp(1.8rem,6vw,3.2rem);max-width:22ch;margin:0 auto}
+.cta .btn-row{justify-content:center}
