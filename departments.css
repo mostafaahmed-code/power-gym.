@@ -1,0 +1,22 @@
+/* ===== Departments page styles ===== */
+/* ===== Department detail ===== */
+.dept{border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--panel);margin-top:16px}
+.dept .dimg{position:relative;aspect-ratio:16/7;overflow:hidden}
+.dept .dimg img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05) brightness(.78)}
+.dept .dimg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.2),rgba(11,11,12,.9))}
+.dept .dbody{padding:22px}
+.dept h3{font-size:1.5rem;margin-bottom:8px}
+.dept h4{font-family:var(--body);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:20px 0 8px}
+.dept p{color:var(--muted);font-size:.95rem}
+.dept ul{color:var(--muted);font-size:.92rem;line-height:1.8;margin:0;padding-left:18px;columns:2}
+@media(max-width:520px){.dept ul{columns:1}}
+@media(min-width:900px){.dept{display:grid;grid-template-columns:1fr 1.25fr;align-items:stretch}.dept .dimg{aspect-ratio:auto;height:100%}}
+
+/* ===== Tables ===== */
+.tbl-wrap{overflow-x:auto;margin-top:24px;border:1px solid var(--line);border-radius:4px;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;min-width:600px;font-size:.9rem}
+th{background:#17171a;color:var(--accent);font-family:var(--body);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;text-align:left;padding:13px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:13px 14px;border-bottom:1px solid rgba(255,255,255,.06);color:var(--muted)}
+tr:last-child td{border-bottom:0}
+td b{color:#fff;font-weight:600}
+tbody tr:hover td{background:rgba(255,255,255,.02)}
