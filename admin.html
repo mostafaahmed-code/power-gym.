@@ -159,7 +159,17 @@
         overflow-x: auto
       }
     }
-  </style>
+  </style> 
+
+
+<script>
+var u = localStorage.getItem('pgUser');
+if (!u) { location.replace('login.html'); }
+else if (u !== 'hnouramahmoud812@gmail.com') { location.replace('home.html'); }
+</script>
+
+
+  
 </head>
 
 <body>
