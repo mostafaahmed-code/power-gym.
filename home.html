@@ -1,0 +1,232 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0b0c">
+<meta name="description" content="Power GYM, Nasr City Cairo. Five training departments, certified coaches and modern equipment under one roof.">
+<title>Power GYM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="img/hero.webp" media="(min-width:701px)">
+<link rel="preload" as="image" href="img/hero-m.webp" media="(max-width:700px)">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="home.css">
+
+</head>
+<body data-page="home">
+<div class="pg-root">
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="index.html">POWER<span>/</span>GYM</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu">&#9776;</button>
+    <nav id="mainNav">
+      <a href="index.html" class="pg-active" data-nav="home">Home</a>
+      <a href="departments.html" data-nav="departments" target="_blank" >Departments</a>
+      <a href="schedule.html" data-nav="schedule"  >Schedule</a>
+      <a href="trainers.html" data-nav="trainers" target="_blank" >Trainers</a>
+      <a href="membership.html" data-nav="membership" target="_blank" >Membership</a>
+      <a href="contact.html" data-nav="contact" target="_blank" >Contact</a>
+      <a href="join.html" data-nav="join" target="_blank" >Join</a>
+      <a href="admin.html" data-nav="admin" target="_blank" >Admin</a>
+      <a href="login.html" data-nav="login" target="_blank" >Login</a>
+      <span class="who" id="whoAmI"></span>
+      <button type="button" id="logoutBtn" class="logout">Logout</button>
+    </nav>
+  </div>
+</header>
+
+<div class="pg-page pg-on" data-page="home">
+
+  <section class="hero">
+    <picture class="hero-bg">
+      <source media="(max-width:700px)" srcset="img/Power_Gym1.jpeg">
+      <img src="img/Power_Gym1.jpeg" alt="Powerlifter loading plates on a barbell in a dark gym" width="1600" height="900" fetchpriority="high" decoding="async">
+    </picture>
+    <div class="wrap">
+      <p class="kicker">Nasr City &middot; Cairo</p>
+      <h1>Build <em>power.</em><br>Every day.</h1>
+      <p class="lede">Modern equipment, certified coaches and five training departments under one roof. Join today and get your first week free.</p>
+      <div class="btn-row">
+        <a href="join.html" class="btn btn-primary" >Join now</a>
+        <a href="departments.html" class="btn btn-ghost">See departments</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>500+</b><span>Members</span></div>
+        <div class="stat"><b>12</b><span>Coaches</span></div>
+        <div class="stat"><b>5</b><span>Departments</span></div>
+        <div class="stat"><b>40+</b><span>Classes / week</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad">
+    <div class="wrap">
+      <div class="two">
+        <div>
+          <p class="eyebrow">About us</p>
+          <h2 class="sec">Stronger <em>together</em></h2>
+          <p class="lead">Power GYM opened in 2018 with one small weights room and a simple idea: everyone can get stronger with the right guidance. Today we are a 1,800 square meter training center with five departments, 12 certified coaches and more than 500 active members.</p>
+          <p class="lead mt">Whether you are lifting for the first time or preparing for a competition, we build a plan around your goal. Every new member gets a free fitness assessment and a personal starter program.</p>
+          <div class="btn-row"><a href="trainers.html" class="btn btn-ghost">Meet the coaches</a></div>
+        </div>
+        <div class="frame">
+          <img src="img/Me and Meabed.jpeg" alt="Athlete pulling a heavy deadlift, orange duotone" width="900" height="1100" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <img src="img/Rony.jpeg" alt="Athlete pressing a barbell on a bench" width="1600" height="640" loading="lazy" decoding="async">
+    <div class="wrap">
+      <h2>Train with a plan, not on <em>instinct</em></h2>
+      <p class="lead">Every program starts with a measurement, not a guess. Your coach tracks your numbers, adjusts the load and keeps you moving forward week after week.</p>
+      <div class="band-stats">
+        <div><b>1,800</b><span>m&sup2; training floor</span></div>
+        <div><b>60</b><span>kg dumbbells max</span></div>
+        <div><b>18h</b><span>open every day</span></div>
+        <div><b>7</b><span>free days to start</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad">
+    <div class="wrap">
+      <p class="eyebrow">Why Power GYM</p>
+      <h2 class="sec">Built for <em>results</em></h2>
+      <div class="grid g3">
+        <div class="card"><span class="idx">01</span><h3>Certified coaches</h3><p>Every coach holds a recognized certificate and is first-aid trained.</p></div>
+        <div class="card"><span class="idx">02</span><h3>Modern equipment</h3><p>New machines, free weights up to 60 kg dumbbells and a full cardio floor.</p></div>
+        <div class="card"><span class="idx">03</span><h3>Flexible hours</h3><p>Open from 6 AM until midnight so training fits around work and study.</p></div>
+        <div class="card"><span class="idx">04</span><h3>Clean and safe</h3><p>Cleaned every hour, with lockers, showers and a first-aid station.</p></div>
+        <div class="card"><span class="idx">05</span><h3>Group energy</h3><p>More than 40 group classes every week for all levels.</p></div>
+        <div class="card"><span class="idx">06</span><h3>Track progress</h3><p>Body measurements every month so you can see your results.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Our departments</p>
+      <h2 class="sec">Pick your <em>battlefield</em></h2>
+      <div class="deptgrid">
+        <a class="deptcard big" href="departments.html#bodybuilding">
+          <img src="img/dept-bodybuilding.webp" alt="Lifter gripping a loaded barbell" width="800" height="600" loading="lazy" decoding="async">
+          <div class="dc-body"><h3>Bodybuilding</h3><span>Free weights &middot; 40 machines</span></div>
+        </a>
+        <a class="deptcard big" href="departments.html#cardio">
+          <img src="img/dept-cardio.webp" alt="Cardio floor with treadmills and bikes" width="800" height="600" loading="lazy" decoding="async">
+          <div class="dc-body"><h3>Cardio</h3><span>Treadmills &middot; bikes &middot; rowers</span></div>
+        </a>
+        <a class="deptcard" href="departments.html#crossfit">
+          <img src="img/dept-crossfit.webp" alt="Athlete lifting a barbell from the floor" width="800" height="600" loading="lazy" decoding="async">
+          <div class="dc-body"><h3>CrossFit</h3><span>Group WODs daily</span></div>
+        </a>
+        <a class="deptcard" href="departments.html#boxing">
+          <img src="img/dept-boxing.webp" alt="Boxing coach giving his fighter pointers between rounds" width="800" height="600" loading="lazy" decoding="async">
+          <div class="dc-body"><h3>Boxing</h3><span>Bags &middot; pads &middot; ring</span></div>
+        </a>
+        <a class="deptcard" href="departments.html#yoga">
+          <img src="img/dept-yoga.webp" alt="Woman practicing a bird-dog yoga pose on a mat" width="800" height="600" loading="lazy" decoding="async">
+          <div class="dc-body"><h3>Yoga</h3><span>Mobility &middot; recovery</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">How to start</p>
+      <h2 class="sec">Three steps, <em>zero guesswork</em></h2>
+      <div class="grid g3">
+        <div class="card"><div class="step-n">01</div><h3>Join online</h3><p>Fill in the short form on the Join page. It takes a minute.</p></div>
+        <div class="card"><div class="step-n">02</div><h3>Free assessment</h3><p>A coach measures your level and asks about your goals.</p></div>
+        <div class="card"><div class="step-n">03</div><h3>Get your plan</h3><p>Receive a personal program and start training.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Members</p>
+      <h2 class="sec">What they <em>say</em></h2>
+      <div class="grid g3">
+        <div class="quote"><p>&ldquo;I lost 12 kg in four months. Coach Omar changed my whole routine.&rdquo;</p><span>Ahmed S. &middot; Bodybuilding</span></div>
+        <div class="quote"><p>&ldquo;The boxing classes are hard but so much fun. Best stress relief ever.&rdquo;</p><span>Mariam K. &middot; Boxing</span></div>
+        <div class="quote"><p>&ldquo;Clean gym, friendly people and the schedule fits my university hours.&rdquo;</p><span>Youssef M. &middot; CrossFit</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <img src="img/band-cta.webp" alt="Hands loading weight plates onto a bar" width="1600" height="560" loading="lazy" decoding="async">
+    <div class="wrap">
+      <h2>Ready to start? Your first week is <em>free.</em></h2>
+      <div class="btn-row"><a href="join.html" class="btn btn-primary">Join now</a></div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="brand">POWER<span>/</span>GYM</div>
+        <p>Build power. Every day. Five departments, certified coaches and modern equipment under one roof.</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <p><a href="departments.html">Departments</a></p>
+        <p><a href="schedule.html">Class schedule</a></p>
+        <p><a href="membership.html">Membership plans</a></p>
+        <p><a href="join.html">Join now</a></p>
+      </div>
+      <div>
+        <h4>Opening hours</h4>
+        <p>Sat - Thu: 6:00 AM - 12:00 AM</p>
+        <p>Friday: 2:00 PM - 11:00 PM</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>25 Sports Street, Cairo</p>
+        <p>+20 100 123 4567</p>
+        <p>info@powergym.example</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>&copy; 2026 Power GYM. All rights reserved.</span>
+      <span>Built as a web course project.</span>
+    </div>
+    <p class="credits"><b>Photo credits:</b> U.S. Army Corps of Engineers, Skelton Gym Powerlifting Competition (public domain); &ldquo;Fit young man doing deadlift exercise in gym&rdquo; (CC BY 2.0); &ldquo;Deadlift-phase 2&rdquo; (CC BY-SA 2.0); Teddyhtsai (CC0); R. Henrik Nilsson (CC BY 4.0); USMC (public domain); San Francisco Foghorn (CC BY 2.0); Dave Cruz / U.S. Navy, fighter pointers between rounds (public domain); “Girl doing bird dog yoga pose” (CC BY 2.0). Sources via Wikimedia Commons. Images cropped and colour-treated.</p>
+  </div>
+</footer>
+
+</div><!-- /.pg-root -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="script.js"></script>
+<script>   (function(){
+  document.querySelectorAll('.stat b').forEach(function(el){
+    var txt = el.textContent.trim();
+    var num = parseInt(txt.replace(/[^0-9]/g,''),10);
+    var suf = txt.replace(/[0-9]/g,'');
+    if (isNaN(num)) return;
+    var done = false;
+    function run(){
+      if (done) return; done = true;
+      var t0 = performance.now(), dur = 1300;
+      requestAnimationFrame(function step(t){
+        var p = Math.min((t-t0)/dur,1);
+        el.textContent = Math.round(num*(1-Math.pow(1-p,3))) + suf;
+        if (p < 1) requestAnimationFrame(step);
+      });
+    }
+    new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) run(); });
+    },{threshold:.4}).observe(el);
+  });
+})();   </script>
+</body>
+</html>
